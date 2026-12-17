@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scoped reset for the public marketing site only (Tailwind preflight is disabled
+   so the admin dashboard's own styles are untouched). */
+@layer base {
+  .site-root {
+    font-family: "Commissioner", sans-serif;
+    color: #0b111a;
+    background: #ffffff;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .site-root *,
+  .site-root *::before,
+  .site-root *::after {
+    box-sizing: border-box;
+  }
+  .site-root h1,
+  .site-root h2,
+  .site-root h3,
+  .site-root h4,
+  .site-root p,
+  .site-root ul,
+  .site-root ol {
+    margin: 0;
+  }
+  .site-root ul,
+  .site-root ol {
+    padding: 0;
+    list-style: none;
+  }
+  .site-root a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .site-root img {
+    display: block;
+    max-width: 100%;
+  }
+  .site-root button,
+  .site-root input,
+  .site-root select,
+  .site-root textarea {
+    font: inherit;
+    color: inherit;
+    margin: 0;
+  }
+  .site-root button {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+  .site-root .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+  }
+  .site-root [hidden] {
+    display: none !important;
+  }
+}
